@@ -1,81 +1,35 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#0b0b12" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0b12">
   <title>Nexus AI</title>
 
   <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    html,
-    body {
+    html, body {
+      margin: 0;
       width: 100%;
       height: 100%;
-      margin: 0;
+      overflow: hidden;
       background: #0b0b12;
-      color: #fff;
-      font-family: Arial, sans-serif;
-    }
-
-    body {
-      display: flex;
-      flex-direction: column;
-      height: 100dvh;
     }
 
     iframe {
       display: block;
       width: 100%;
-      flex: 1;
-      min-height: 0;
-      border: none;
-      background: #0b0b12;
-    }
-
-    footer {
-      padding: 10px 16px;
-      padding-bottom: max(10px, env(safe-area-inset-bottom));
-      text-align: center;
-      font-size: 13px;
-      color: #b8b8c8;
-      background: #14141f;
-      border-top: 1px solid #282838;
-    }
-
-    a {
-      color: #b9a2ff;
-      text-decoration: underline;
-      text-underline-offset: 3px;
-    }
-
-    a:focus-visible {
-      outline: 2px solid #b9a2ff;
-      outline-offset: 4px;
+      height: 100%;
+      height: 100dvh;
+      border: 0;
     }
   </style>
 </head>
-
 <body>
   <iframe
-    src="https://nexusainow.lovable.app/"
+    src="https://nexusia.lovable.app/"
     title="Nexus AI"
-    allow="clipboard-write; microphone; camera; fullscreen"
+    allow="microphone; camera; clipboard-write; fullscreen"
     allowfullscreen
   ></iframe>
-
-  <footer>
-    Não carregou?
-    <a
-      href="https://nexusainow.lovable.app/"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      Abrir Nexus AI diretamente
-    </a>
-  </footer>
 </body>
 </html>
